@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Explore engineering evidence, architecture decisions, milestone history and verification boundaries across Amos Kimiti's selected work.">
+  <meta property="og:title" content="Engineering Evidence | Amos Kimiti">
+  <meta property="og:description" content="How the work is designed, tested, verified and bounded.">
+  <title>Engineering Evidence | Amos Kimiti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="evidence.css">
+</head>
+<body class="evidence-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="container nav" aria-label="Primary navigation"><a href="index.html" class="logo">Amos Kimiti</a><input type="checkbox" id="menu-checkbox" class="menu-checkbox"><label for="menu-checkbox" class="menu-toggle" aria-label="Toggle navigation">☰</label><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="projects.html">Selected work</a></li><li><a href="evidence.html" aria-current="page">Evidence</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="nav-contact">Get in touch ↗</a></li></ul></nav></header>
+  <main id="main">
+    <section class="container page-hero">
+      <p class="eyebrow">ENGINEERING EVIDENCE / 004</p>
+      <h1>Show the work.<br><span class="text-accent">Not just the outcome.</span></h1>
+      <p class="lead">Explore how selected systems are structured, why key decisions were made, what has been exercised, and where the evidence stops. This is an engineering record—not a claim that every project is production-ready.</p>
+      <div class="evidence-hero-meta"><span>ARCHITECTURE</span><span>DECISION RECORDS</span><span>VERIFICATION</span><span>LIMITATIONS</span></div>
+    </section>
+    <div class="container evidence-layout">
+      <div class="evidence-main">
+        <section class="evidence-block" aria-labelledby="pipeline-title">
+          <p class="eyebrow">01 / HOW TO READ THE EVIDENCE</p><h2 id="pipeline-title">A claim has a lifecycle.</h2>
+          <p>Different kinds of engineering evidence answer different questions. A design document shows intent. A test shows behaviour under a particular setup. Independent review checks the interpretation. Deployment evidence establishes what is actually running.</p>
+          <div class="evidence-flow" aria-label="Engineering evidence lifecycle">
+            <div class="evidence-step"><b>01 / SPECIFIED</b><strong>Intent</strong><span>Requirements, constraints and architecture are documented.</span></div>
+            <div class="evidence-step"><b>02 / IMPLEMENTED</b><strong>Artifact</strong><span>Code or a prototype exists for inspection.</span></div>
+            <div class="evidence-step"><b>03 / EXERCISED</b><strong>Tested</strong><span>Defined checks ran in a stated environment.</span></div>
+            <div class="evidence-step"><b>04 / REVIEWED</b><strong>Evidence</strong><span>Results and limitations were examined.</span></div>
+            <div class="evidence-step"><b>05 / RELEASED</b><strong>Operation</strong><span>Deployment and operational behaviour are demonstrated.</span></div>
+          </div>
+          <div class="evidence-legend"><span class="evidence-pill">Research / design</span><span class="evidence-pill verified">Recorded test evidence</span><span class="evidence-pill research">Independent or release evidence varies</span></div>
+          <div class="evidence-note"><p><strong>Important:</strong> These are separate states, not an automatic maturity ladder. A project can have verified components while other capabilities remain research, unimplemented or unauthorised.</p></div>
+        </section>
+
+        <section class="evidence-block" aria-labelledby="architecture-title">
+          <p class="eyebrow">02 / SYSTEM ARCHITECTURES</p><h2 id="architecture-title">Explore the engineering boundaries.</h2>
+          <p>These simplified diagrams communicate responsibility boundaries. They are intentionally labelled conceptual where they do not represent a complete deployed implementation.</p>
+          <details class="evidence-disclosure"><summary>ESAP — request to verified artifact</summary><div class="disclosure-body"><div class="evidence-flow"><div class="evidence-step"><b>INPUT</b><strong>Request</strong><span>Intent and constraints</span></div><div class="evidence-step"><b>MODEL</b><strong>Genome</strong><span>Architecture representation</span></div><div class="evidence-step"><b>PLAN</b><strong>Capabilities</strong><span>Semantic requirements</span></div><div class="evidence-step"><b>LOWER</b><strong>Backend</strong><span>Python / FastAPI target</span></div><div class="evidence-step"><b>CHECK</b><strong>Evidence</strong><span>Artifact and runtime checks</span></div></div><p><a href="esap.html">Read ESAP case study →</a></p></div></details>
+          <details class="evidence-disclosure"><summary>Tiannara — cognition and bounded action</summary><div class="disclosure-body"><div class="evidence-flow"><div class="evidence-step"><b>OBSERVE</b><strong>Context</strong><span>Inputs and observations</span></div><div class="evidence-step"><b>RECALL</b><strong>Memory</strong><span>Retrieve relevant state</span></div><div class="evidence-step"><b>REASON</b><strong>Hypotheses</strong><span>Evaluate possible interpretations</span></div><div class="evidence-step"><b>DECIDE</b><strong>Policy</strong><span>Choose bounded next step</span></div><div class="evidence-step"><b>ACT</b><strong>Feedback</strong><span>Observe result and record</span></div></div><p><a href="tiannara.html">Read Tiannara case study →</a></p><p><em>Conceptual system view; not a claim that every stage is fully autonomous.</em></p></div></details>
+          <details class="evidence-disclosure"><summary>JamiiVerse — avatar customisation pipeline</summary><div class="disclosure-body"><div class="evidence-flow"><div class="evidence-step"><b>IDENTITY</b><strong>Character</strong><span>Selected character base</span></div><div class="evidence-step"><b>CATALOGUE</b><strong>Options</strong><span>Schema-driven categories</span></div><div class="evidence-step"><b>CONFIGURE</b><strong>Variants</strong><span>Selected appearance</span></div><div class="evidence-step"><b>RENDER</b><strong>Preview</strong><span>2D production direction</span></div><div class="evidence-step"><b>VALIDATE</b><strong>State</strong><span>Schema and UI checks</span></div></div><p><a href="jamiiverse.html">Read JamiiVerse case study →</a></p></div></details>
+          <details class="evidence-disclosure"><summary>Robotics — decision to physical feedback</summary><div class="disclosure-body"><div class="evidence-flow"><div class="evidence-step"><b>SENSE</b><strong>Signals</strong><span>Device observations</span></div><div class="evidence-step"><b>INTERPRET</b><strong>Context</strong><span>State estimation</span></div><div class="evidence-step"><b>AUTHORISE</b><strong>Policy</strong><span>Check constraints</span></div><div class="evidence-step"><b>EXECUTE</b><strong>Control</strong><span>Validated command</span></div><div class="evidence-step"><b>MONITOR</b><strong>Feedback</strong><span>Observe device response</span></div></div><p><a href="robotics.html">Read Robotics case study →</a></p><p><em>Conceptual architecture; not a deployed or certified controller.</em></p></div></details>
+        </section>
+
+        <section class="evidence-block" aria-labelledby="decisions-title">
+          <p class="eyebrow">03 / ENGINEERING DECISION RECORDS</p><h2 id="decisions-title">The why behind the implementation.</h2>
+          <div class="decision-grid">
+            <article class="decision-card"><span class="decision-id">ADR-ESAP-01</span><h3>Keep intent separate from backend code.</h3><p>Represent architecture and capability semantics before lowering into a specific framework. This reduces framework leakage and makes backend support auditable.</p><span class="decision-status">Architectural direction</span></article>
+            <article class="decision-card"><span class="decision-id">ADR-ESAP-02</span><h3>Do not equate generation with verification.</h3><p>Generated files prove that an artifact was emitted—not that the resulting application behaves correctly. Runtime-dependent capabilities need runtime evidence.</p><span class="decision-status">Verification principle</span></article>
+            <article class="decision-card"><span class="decision-id">ADR-JV-01</span><h3>Use a structured avatar catalogue.</h3><p>Character identities, categories, entries and variants are represented as a schema-backed catalogue rather than scattered UI-specific options.</p><span class="decision-status">Implemented milestone</span></article>
+            <article class="decision-card"><span class="decision-id">ADR-JV-02</span><h3>Keep 2D as the production direction.</h3><p>The 3D proof of concept was measured for frame rate, cold start and memory. Its higher resource cost informed keeping production direction 2D.</p><span class="decision-status">Measured prototype decision</span></article>
+            <article class="decision-card"><span class="decision-id">ADR-TIA-01</span><h3>Separate capability from authority.</h3><p>Automated analysis and successful checks do not grant production authority. Consequential approval remains a distinct governance action.</p><span class="decision-status">Governance principle</span></article>
+            <article class="decision-card"><span class="decision-id">ADR-ROB-01</span><h3>Separate cognition from actuation.</h3><p>High-level intent should pass through policy and device-specific validation before a physical command can be issued.</p><span class="decision-status">Architecture / research</span></article>
+          </div>
+          <div class="evidence-note"><p>These are concise portfolio decision summaries, not substitutes for the full internal ADRs or project specifications. Status labels indicate the scope of the claim.</p></div>
+        </section>
+
+        <section class="evidence-block" aria-labelledby="metrics-title">
+          <p class="eyebrow">04 / RECORDED MEASUREMENTS</p><h2 id="metrics-title">Numbers with their context attached.</h2>
+          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>PROJECT</th><th>MEASURE</th><th>RECORDED RESULT</th><th>INTERPRETATION</th></tr></thead><tbody>
+            <tr><td>JamiiVerse Avatar Studio</td><td>M1 / M2 checks</td><td>64/64 · 77/77</td><td>Milestone suite results; not whole-app certification.</td></tr>
+            <tr><td>JamiiVerse RP02</td><td>Prototype tests</td><td>116</td><td>Recorded prototype test count.</td></tr>
+            <tr><td>Avatar 3D POC</td><td>Frame rate</td><td>~60.1 fps</td><td>Measured proof-of-concept result on the test device.</td></tr>
+            <tr><td>Avatar 3D POC</td><td>Cold start</td><td>~1.2–1.7 s</td><td>Recorded prototype startup measurement.</td></tr>
+            <tr><td>Avatar 3D POC</td><td>Process memory</td><td>137 MB GLES · 179 MB Vulkan</td><td>Recorded PSS figures; not universal device benchmarks.</td></tr>
+          </tbody></table></div>
+          <div class="evidence-note"><p>Measurements are historical project notes supplied for this portfolio. Device, build and measurement conditions matter; results should not be compared as controlled cross-platform benchmarks.</p></div>
+        </section>
+
+        <section class="evidence-block" aria-labelledby="timeline-title">
+          <p class="eyebrow">05 / DEVELOPMENT MILESTONES</p><h2 id="timeline-title">Progress as a sequence of evidence.</h2>
+          <div class="maturity-rail">
+            <div class="maturity-item"><b>M1 / Foundation</b><span>Portfolio identity, shared visual language and initial project framing.</span></div>
+            <div class="maturity-item"><b>M2 / Homepage</b><span>Editorial homepage, responsive layouts and flagship work presentation.</span></div>
+            <div class="maturity-item"><b>M3 / Case studies</b><span>Four engineering deep dives with architecture, trade-offs and scope boundaries.</span></div>
+            <div class="maturity-item"><b>M4 / Evidence layer</b><span>Interactive architecture disclosures, decision summaries and contextual metrics.</span></div>
+          </div>
+        </section>
+
+        <section class="evidence-block" aria-labelledby="limits-title">
+          <p class="eyebrow">06 / LIMITATIONS & NEXT PROOF</p><h2 id="limits-title">What remains to be demonstrated.</h2>
+          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>AREA</th><th>WHAT THIS PORTFOLIO SHOWS</th><th>WHAT WOULD STRENGTHEN THE CLAIM</th></tr></thead><tbody>
+            <tr><td>ESAP multi-language</td><td>Backend-neutral architecture direction and a concrete Python/FastAPI target.</td><td>Independent conformance suites and runtime evidence for each additional backend.</td></tr>
+            <tr><td>Autonomous engineering</td><td>Compiler and capability-verification concepts.</td><td>End-to-end repository tasks, reviewable diffs, regression tests and reproducible evaluations.</td></tr>
+            <tr><td>Tiannara cognition</td><td>Research architecture and governance principles.</td><td>Reproducible task evaluations, ablations, failure analysis and independent review.</td></tr>
+            <tr><td>JamiiVerse release</td><td>Android implementation milestones and avatar prototype measurements.</td><td>Broader device testing, release pipeline evidence and user-facing operational validation.</td></tr>
+            <tr><td>Robotics</td><td>Mechatronics foundation and conceptual control architecture.</td><td>Hardware-in-the-loop experiments, safety analysis and domain-specific validation.</td></tr>
+          </tbody></table></div>
+          <p style="margin-top:1rem">The most credible next step is not to claim more. It is to publish reproducible, appropriately scoped evidence for each additional capability.</p>
+        </section>
+      </div>
+      <aside class="evidence-aside"><div class="evidence-aside-inner"><p class="eyebrow">EVIDENCE INDEX</p><h3>Explore the work</h3><ul><li>System architecture boundaries</li><li>Engineering decision summaries</li><li>Recorded milestone metrics</li><li>Development sequence</li><li>Open verification gaps</li></ul><a href="esap.html">ESAP case study ↗</a><a href="tiannara.html">Tiannara case study ↗</a><a href="jamiiverse.html">JamiiVerse case study ↗</a><a href="robotics.html">Robotics case study ↗</a><a href="projects.html">All selected work ↗</a></div></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><a href="index.html" class="logo">Amos Kimiti</a><p>Building intelligent systems.<br>Engineering them for verification.</p></div><div><h3>EXPLORE</h3><ul><li><a href="projects.html">Selected work</a></li><li><a href="evidence.html">Engineering evidence</a></li><li><a href="about.html">About</a></li></ul></div><div><h3>CONNECT</h3><ul><li><a href="mailto:karamos473@gmail.com">Email ↗</a></li><li><a href="https://github.com/Kimiti4" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li></ul></div></div><p class="footer-bottom">© 2026 AMOS KIMITI · ENGINEERING WITH EVIDENCE</p></footer>
+</body></html>
