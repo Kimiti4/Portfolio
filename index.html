@@ -3,115 +3,111 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Amos Kimiti — Software & AI Systems Engineer building intelligent, measurable and verifiable systems.">
-  <title>Amos Kimiti | Software & AI Systems Engineer</title>
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Amos Kimiti is a software and AI systems engineer working across intelligent software, distributed systems, robotics and engineering verification.">
+  <meta property="og:title" content="Amos Kimiti — Engineering Intelligence">
+  <meta property="og:description" content="Building intelligent systems. Engineering them for verification.">
+  <meta property="og:type" content="website">
+  <title>Amos Kimiti — Engineering Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
 </head>
 <body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="container nav" aria-label="Primary navigation">
-      <a href="index.html" class="logo">Amos Kimiti</a>
+      <a href="index.html" class="logo" aria-label="Amos Kimiti home">Amos Kimiti</a>
       <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
-      <label for="menu-checkbox" class="menu-toggle" aria-label="Toggle navigation">☰</label>
-      <ul class="nav-links">
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Systems</a></li>
-        <li><a href="contact.html">Contact</a></li>
+      <label for="menu-checkbox" class="menu-toggle" aria-label="Toggle navigation" aria-controls="primary-links">☰</label>
+      <ul class="nav-links" id="primary-links">
+        <li><a href="#work">Selected work</a></li><li><a href="#approach">Approach</a></li>
+        <li><a href="about.html">About</a></li><li><a href="contact.html" class="nav-contact">Get in touch <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
   </header>
-
-  <main>
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-text">
-        <p class="eyebrow">SOFTWARE • AI • SYSTEMS ENGINEERING</p>
-        <h1 id="hero-title">I build intelligent systems and engineer them for verification.</h1>
-        <p class="lead">Software & AI Systems Engineer with a Mechatronics, Robotics and Automation foundation. I work across full-stack applications, autonomous architectures, distributed systems, AI integration and engineering verification.</p>
-        <div class="actions">
-          <a href="projects.html" class="btn">Explore systems</a>
-          <a href="about.html" class="btn btn-secondary">About my engineering path</a>
+  <main id="main">
+    <section class="home-hero container" aria-labelledby="hero-title">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> SOFTWARE · AI · SYSTEMS ENGINEERING</p>
+        <p class="hero-kicker">ENGINEERING INTELLIGENCE <span>— 001</span></p>
+        <h1 id="hero-title">Building systems<br>that <span class="text-accent">think</span>, adapt<br>and stand up to<br>verification<span class="hero-period">.</span></h1>
+        <p class="hero-intro">I'm Amos Kimiti — a software and AI systems engineer with a foundation in mechatronics, robotics and automation. I turn complex ideas into systems that can be inspected, tested and improved.</p>
+        <div class="hero-actions"><a class="btn" href="#work">Explore selected work <span aria-hidden="true">↘</span></a><a class="text-link hero-about-link" href="about.html">More about my work <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-meta"><span>BASED IN NAIROBI, KENYA</span><span class="meta-divider" aria-hidden="true"></span><span>OPEN TO ENGINEERING OPPORTUNITIES</span></div>
+      </div>
+      <div class="hero-art" data-reveal data-reveal-delay="120">
+        <div class="art-topline"><span>FIG. 01 / SYSTEMS IN MOTION</span><span>AK—001</span></div>
+        <div class="orbit-stage" role="img" aria-label="Abstract orbital systems visualization surrounding Amos Kimiti's portrait">
+          <div class="orbit-grid" aria-hidden="true"></div>
+          <svg class="orbit-svg" viewBox="0 0 520 520" aria-hidden="true">
+            <defs><linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ce0d5" stop-opacity=".8"/><stop offset="1" stop-color="#d6a96b" stop-opacity=".22"/></linearGradient><radialGradient id="coreGlow"><stop offset="0" stop-color="#8ce0d5" stop-opacity=".22"/><stop offset="1" stop-color="#8ce0d5" stop-opacity="0"/></radialGradient></defs>
+            <circle cx="260" cy="260" r="210" fill="none" stroke="#8ce0d5" stroke-opacity=".13" stroke-dasharray="2 9"/>
+            <circle cx="260" cy="260" r="164" fill="none" stroke="url(#orbitStroke)" stroke-opacity=".38"/>
+            <ellipse cx="260" cy="260" rx="218" ry="94" transform="rotate(-36 260 260)" fill="none" stroke="#8ce0d5" stroke-opacity=".32" stroke-width="1.2"/>
+            <ellipse cx="260" cy="260" rx="218" ry="94" transform="rotate(48 260 260)" fill="none" stroke="#d6a96b" stroke-opacity=".28" stroke-width="1.2"/>
+            <circle cx="260" cy="260" r="132" fill="url(#coreGlow)"/>
+            <g class="orbit-points"><circle cx="72" cy="164" r="4" fill="#8ce0d5"/><circle cx="432" cy="190" r="3.5" fill="#d6a96b"/><circle cx="348" cy="455" r="4" fill="#8ce0d5"/><circle cx="164" cy="56" r="3" fill="#d6a96b"/></g>
+            <path d="M260 24V78 M260 442V496 M24 260H78 M442 260H496" stroke="#8ce0d5" stroke-opacity=".3"/>
+          </svg>
+          <div class="orbit-core"><div class="portrait-frame"><img src="images/imageAmos.jpg" alt="Portrait of Amos Kimiti" width="320" height="400" fetchpriority="high"></div><span class="portrait-index">AM / ENGINEER</span></div>
+          <div class="orbit-label orbit-label-a"><span class="orbit-label-dot"></span> INTELLIGENCE</div><div class="orbit-label orbit-label-b"><span class="orbit-label-dot"></span> SYSTEMS</div><div class="orbit-label orbit-label-c"><span class="orbit-label-dot"></span> VERIFICATION</div>
+          <span class="orbit-coordinate coordinate-a">01°17'S<br>36°49'E</span><span class="orbit-coordinate coordinate-b">FIG 001—A</span>
         </div>
-      </div>
-      <div class="hero-image">
-        <img src="images/imageAmos.jpg" alt="Amos Kimiti" width="320" height="320">
+        <div class="art-caption"><span>HUMAN CURIOSITY × ENGINEERING RIGOUR</span><span>SCROLL TO EXPLORE ↓</span></div>
       </div>
     </section>
 
-    <section class="container section" aria-labelledby="flagship-title">
-      <div class="section-heading">
-        <p class="eyebrow">FLAGSHIP SYSTEM</p>
-        <h2 id="flagship-title">Tiannara</h2>
-      </div>
-      <article class="feature-card">
-        <div>
-          <span class="status public">Public AI platform</span>
-          <h3>Autonomous discovery and cognitive engineering</h3>
-          <p>Tiannara is the primary AI engineering system behind my work on discovery, memory, cognition, forecasting, autonomous software, experimentation and measurement integrity. The core AI platform is public, while selected research and system components remain private.</p>
-          <ul class="feature-list">
-            <li>Discovery, hypotheses, experiments and falsification workflows</li>
-            <li>Constitutional safety and action gating</li>
-            <li>Forecasting and decision intelligence research</li>
-            <li>Measurement, audit and certification discipline</li>
-          </ul>
-          <a href="https://github.com/Kimiti4/Tiannara" target="_blank" rel="noopener noreferrer" class="text-link">View Tiannara AI repository →</a>
-        </div>
-      </article>
-    </section>
+    <section class="signal-strip" aria-label="Engineering disciplines"><div class="container signal-inner"><span>01 / SOFTWARE ENGINEERING</span><span>02 / ARTIFICIAL INTELLIGENCE</span><span>03 / DISTRIBUTED SYSTEMS</span><span>04 / ROBOTICS & AUTOMATION</span></div></section>
 
-    <section class="container section" aria-labelledby="work-title">
-      <div class="section-heading">
-        <p class="eyebrow">FLAGSHIP PUBLIC WORK</p>
-        <h2 id="work-title">The systems I can show</h2>
-      </div>
-      <div class="projects-grid">
-        <article class="card">
-          <span class="tag">Tiannara ESAP</span>
-          <h3>Full-Stack Autonomous Software Compiler</h3>
-          <p>The public ESAP work exploring autonomous API and full-stack software generation, evolutionary architecture, multi-objective fitness, code generation, verification and evolution tracking.</p>
-          <a href="https://github.com/Kimiti4/autonomous-API-Gen" target="_blank" rel="noopener noreferrer" class="text-link">View ESAP repository →</a>
+    <section class="container home-section" id="work" aria-labelledby="work-title">
+      <div class="section-intro" data-reveal><div><p class="eyebrow">02 — SELECTED ENGINEERING WORK</p><h2 id="work-title">Ideas made<br><span class="text-muted">into systems.</span></h2></div><p class="section-summary">A selection of systems and experiments exploring intelligent software, autonomous engineering and real-world product development.</p></div>
+      <div class="work-grid">
+        <article class="work-card work-card-featured" data-reveal>
+          <div class="work-visual visual-tiannara" aria-hidden="true"><div class="visual-orbit visual-orbit-one"></div><div class="visual-orbit visual-orbit-two"></div><div class="visual-core"><span>τ</span></div><span class="visual-node node-one"></span><span class="visual-node node-two"></span><span class="visual-node node-three"></span><span class="visual-code">DISCOVER / REASON / VERIFY</span></div>
+          <div class="work-content"><div class="work-meta"><span>01 / INTELLIGENT SYSTEMS</span><span class="work-status">ACTIVE DEVELOPMENT</span></div><h3>Tiannara</h3><p>An ambitious intelligent-systems platform exploring discovery, memory, cognition, experimentation, forecasting and evidence-bound decision-making.</p><div class="work-tags"><span>AI systems</span><span>Cognitive architecture</span><span>Research</span></div><div class="work-links"><a class="text-link" href="tiannara.html">Read case study ↗</a><a class="text-link" href="https://github.com/Kimiti4/Tiannara" target="_blank" rel="noopener noreferrer">Public platform ↗</a></div></div>
         </article>
-        <article class="card">
-          <span class="tag">Deployed full-stack</span>
-          <h3>BridgeKE</h3>
-          <p>A deployed community platform demonstrating end-to-end frontend, backend, authentication, APIs, persistence and production deployment.</p>
-          <div class="card-links"><a href="https://iyf-s10-week-12-mshi-dev15.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Live application →</a> <a href="https://github.com/Kimiti4/iyf-s10-week-12-Kimiti4" target="_blank" rel="noopener noreferrer" class="text-link">Repository →</a></div>
+        <article class="work-card" data-reveal data-reveal-delay="80">
+          <div class="work-visual visual-esap" aria-hidden="true"><div class="code-window"><div class="code-window-bar"><i></i><i></i><i></i><span>architecture.flow</span></div><div class="code-lines"><b>01</b><span class="code-cyan">request</span> → <span>analyze()</span><b>02</b><span class="code-cyan">design</span> → <span>evaluate()</span><b>03</b><span class="code-cyan">generate</span> → <span>verify()</span><b>04</b><span class="code-gold">evidence</span> → <span>report()</span></div></div></div>
+          <div class="work-content"><div class="work-meta"><span>02 / SOFTWARE ENGINEERING</span><span class="work-status">RESEARCH & BUILD</span></div><h3>ESAP</h3><p>Research and implementation toward an autonomous software engineering platform spanning requirements, architecture, code generation and verification.</p><div class="work-tags"><span>Compiler architecture</span><span>Full-stack</span><span>Verification</span></div><div class="work-links"><a class="text-link" href="esap.html">Read case study ↗</a><a class="text-link" href="https://github.com/Kimiti4/autonomous-API-Gen" target="_blank" rel="noopener noreferrer">Public repository ↗</a></div></div>
         </article>
-        <article class="card">
-          <span class="tag">Full-stack</span>
-          <h3>JamiiLink</h3>
-          <p>A community platform developed through the IYF full-stack progression, extending into authentication, organizations, APIs, PWA capabilities and deployment work.</p>
-          <a href="https://github.com/Kimiti4/iyf-s10-week-12-Kimiti4" target="_blank" rel="noopener noreferrer" class="text-link">View repository →</a>
+        <article class="work-card" data-reveal data-reveal-delay="150">
+          <div class="work-visual visual-bridge" aria-hidden="true"><div class="bridge-ui"><div class="bridge-ui-top"><span></span><span></span><span></span></div><div class="bridge-ui-body"><div class="bridge-ui-side"></div><div class="bridge-ui-main"><i></i><i></i><i></i><i></i></div></div></div><span class="bridge-orbit bridge-orbit-a"></span><span class="bridge-orbit bridge-orbit-b"></span></div>
+          <div class="work-content"><div class="work-meta"><span>03 / PRODUCT ENGINEERING</span><span class="work-status">DEPLOYED PROJECT</span></div><h3>BridgeKE</h3><p>A deployed community platform demonstrating end-to-end product development across frontend, backend, authentication, APIs and persistence.</p><div class="work-tags"><span>React</span><span>Node.js</span><span>Full-stack</span></div><div class="work-links"><a class="text-link" href="jamiiverse.html">Read JamiiVerse case study ↗</a><a class="text-link" href="https://iyf-s10-week-12-mshi-dev15.vercel.app/" target="_blank" rel="noopener noreferrer">BridgeKE live app ↗</a><a class="text-link" href="https://github.com/Kimiti4/iyf-s10-week-12-Kimiti4" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
         </article>
       </div>
+      <div class="work-footer"><span>MORE EXPERIMENTS, RESEARCH & ENGINEERING NOTES</span><a href="projects.html" class="text-link">View all projects <span aria-hidden="true">↗</span></a></div>
     </section>
 
-    <section class="container section" aria-labelledby="research-title">
-      <div class="section-heading">
-        <p class="eyebrow">RESEARCH & VERIFICATION</p>
-        <h2 id="research-title">Engineering beyond the UI</h2>
+    <section class="approach-section" id="approach" aria-labelledby="approach-title"><div class="container approach-inner">
+      <div class="approach-heading" data-reveal><p class="eyebrow">03 — HOW I THINK ABOUT ENGINEERING</p><h2 id="approach-title">A working system<br>is only the <span class="text-accent">beginning.</span></h2><p>Good engineering is more than making something run. It's understanding the problem, making deliberate choices and knowing what the evidence actually supports.</p></div>
+      <div class="principle-list" data-reveal data-reveal-delay="100">
+        <div class="principle"><span>01</span><div><h3>Understand before building</h3><p>Interrogate the problem, constraints, users and failure conditions before choosing an implementation.</p></div><span class="principle-mark">↗</span></div>
+        <div class="principle"><span>02</span><div><h3>Architecture with intent</h3><p>Make system boundaries, interfaces, trade-offs and assumptions explicit.</p></div><span class="principle-mark">↗</span></div>
+        <div class="principle"><span>03</span><div><h3>Verify what matters</h3><p>Test observable behaviour, measure outcomes and keep claims within the limits of evidence.</p></div><span class="principle-mark">↗</span></div>
+        <div class="principle"><span>04</span><div><h3>Improve continuously</h3><p>Use failures, feedback and new evidence to refine the system rather than hide its limitations.</p></div><span class="principle-mark">↗</span></div>
       </div>
-      <div class="grid-3">
-        <article class="card"><h3>ASC</h3><p>Autonomous Software Civilization research inside Tiannara, focused on autonomous software capabilities, runtime integrity and controlled adoption.</p></article>
-        <article class="card"><h3>EFDI</h3><p>Forecasting and Decision Intelligence work covering forecasting, calibration, decision support and bounded certification.</p></article>
-        <article class="card"><h3>Measurement Integrity</h3><p>Evidence-driven testing, regression characterization, audits, benchmarks and certification gates designed to keep system claims bounded by what has actually been verified.</p></article>
+    </div></section>
+
+    <section class="container capability-section" aria-labelledby="capability-title"><div class="capability-heading" data-reveal><p class="eyebrow">04 — ENGINEERING TERRITORY</p><h2 id="capability-title">Where I work.</h2><p>My foundation in physical engineering informs how I approach software, intelligent systems and complex technical problems.</p></div>
+      <div class="capability-grid" data-reveal data-reveal-delay="100">
+        <div class="capability"><span>01</span><h3>Software</h3><p>Backend · APIs · Full-stack · Architecture</p></div>
+        <div class="capability"><span>02</span><h3>Artificial intelligence</h3><p>Agent systems · Memory · Reasoning · Evolution</p></div>
+        <div class="capability"><span>03</span><h3>Distributed systems</h3><p>Concurrency · Messaging · Resilience · Data</p></div>
+        <div class="capability"><span>04</span><h3>Robotics & automation</h3><p>Mechatronics · Control · Embedded systems</p></div>
+        <div class="capability"><span>05</span><h3>Research & verification</h3><p>Experimentation · Testing · Measurement · Evidence</p></div>
       </div>
     </section>
 
-    <section class="container section callout" aria-labelledby="method-title">
-      <p class="eyebrow">ENGINEERING METHOD</p>
-      <h2 id="method-title">Architecture → Implementation → Testing → Measurement → Verification → Certification → Iteration</h2>
-      <p>I care about systems that can be inspected, tested and improved—not just systems that look impressive in a demo.</p>
-    </section>
+    <section class="container closing-section" data-reveal aria-labelledby="closing-title"><p class="eyebrow">05 — THE NEXT CHALLENGE</p><h2 id="closing-title">Have a complex problem<br>worth <span class="text-accent">engineering?</span></h2><p>I'm interested in ambitious engineering teams, research opportunities and collaborations where rigorous thinking meets practical implementation.</p><div class="hero-actions"><a class="btn" href="contact.html">Start a conversation <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/Kimiti4" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a></div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div><h3>Amos Kimiti</h3><p>Software & AI Systems Engineer building intelligent systems across software, AI, automation and engineering.</p></div>
-      <div><h3>Explore</h3><ul><li><a href="about.html">About</a></li><li><a href="projects.html">Systems</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div><h3>Connect</h3><p><a href="mailto:karamos473@gmail.com">karamos473@gmail.com</a></p><p><a href="https://github.com/Kimiti4" target="_blank" rel="noopener noreferrer">GitHub</a></p></div>
-    </div>
-    <p class="footer-bottom">© 2026 Amos Kimiti</p>
-  </footer>
+  <footer class="site-footer home-footer"><div class="container footer-grid">
+    <div><a href="index.html" class="logo">Amos Kimiti</a><p class="footer-note">Building intelligent systems.<br>Engineering them for verification.</p></div>
+    <div><h3>EXPLORE</h3><ul><li><a href="#work">Selected work</a></li><li><a href="projects.html">All projects</a></li><li><a href="about.html">About</a></li></ul></div>
+    <div><h3>CONNECT</h3><ul><li><a href="mailto:karamos473@gmail.com">Email ↗</a></li><li><a href="https://github.com/Kimiti4" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li><li><a href="https://www.linkedin.com/in/amos-kariuki-12857123/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li></ul></div>
+  </div><div class="container footer-bottom"><span>© <span id="current-year">2026</span> AMOS KIMITI</span><span>DESIGNED WITH INTENT · BUILT WITH EVIDENCE</span><a href="#main">BACK TO TOP ↑</a></div></footer>
 </body>
 </html>
