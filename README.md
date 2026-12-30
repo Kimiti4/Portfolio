@@ -10,7 +10,7 @@ The portfolio documents my progression from mechatronics and automation engineer
 
 ## 🌐 Live Portfolio
 
-**https://kimiti4.github.io/**
+**https://kimiti4.github.io/Portfolio/**
 
 The portfolio provides a structured view of my engineering work, including:
 
