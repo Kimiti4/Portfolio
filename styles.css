@@ -122,3 +122,12 @@ textarea { min-height: 160px; resize: vertical; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* M5 — mobile app and game project artwork */
+.mobile-app-card .app-cover{height:auto;aspect-ratio:16/9;margin:-.35rem -.35rem 1.15rem;overflow:hidden;border:1px solid var(--border);border-radius:10px;background:#101a20}
+.mobile-app-card .app-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.mobile-app-card .status{margin-bottom:.65rem}
+.mobile-app-card p{color:var(--muted)}
+.mobile-apps-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.mobile-apps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.mobile-apps-grid{grid-template-columns:1fr}}
